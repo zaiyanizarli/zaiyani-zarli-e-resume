@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dean's List Award</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #add8e6;
+            margin: 0;
+        }
+
+        header {
+            background-color: #FFFFFF;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex: 1;
+            align-items: center;
+            gap: 14px;
+        }
+
+        nav a,
+        .ach-drop > a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            padding: 6px 10px;
+        }
+
+        nav a:hover,
+        .ach-drop > a:hover {
+            color: #007bff;
+        }
+
+        nav a.active,
+        .ach-drop > a.active {
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        .ach-drop {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .ach-drop .dropdown-menu {
+            min-width: 170px;
+            padding: 8px 0;
+        }
+
+        /* Table Design */
+        table {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+        }
+
+        td {
+            text-align: center;
+            padding: 12px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px 20px;
+            background-color: #ffffff;
+            border-top: 1px solid #ccc;
+            text-align: center;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .footer-info {
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">ZAIYANI ZARLI</div>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="contact.html">Contacts</a>
+
+            <div class="dropdown ach-drop">
+                <a class="active" href="#" id="achievementDropdown">Achievement</a>
+
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" href="deanslist.html">Dean's List Award</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="container mt-4">
+        <h2>🎓 Dean’s List Award</h2>
+        <hr>
+
+        <p>Below are the semesters in which I achieved the Dean’s List Award:</p>
+
+        <div class="table-responsive mt-4">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Semester</th>
+                        <th>CGPA</th>
+                        <th>Award</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Semester 1</td>
+                        <td>3.57</td>
+                        <td>Dean’s List</td>
+                        <td><a href="img/result1.pdf" target="_blank" class="btn btn-primary btn-sm">View</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Semester 2</td>
+                        <td>3.78</td>
+                        <td>Dean’s List</td>
+                        <td><a href="img/result2.pdf" target="_blank" class="btn btn-primary btn-sm">View</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Semester 3</td>
+                        <td>3.67</td>
+                        <td>Dean’s List</td>
+                        <td><a href="img/result3.pdf" target="_blank" class="btn btn-primary btn-sm">View</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Semester 4</td>
+                        <td>3.82</td>
+                        <td>Dean’s List</td>
+                        <td><a href="img/result4.pdf" target="_blank" class="btn btn-primary btn-sm">View</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-info">
+            <p>🌐 Recommended: Latest Chrome, Firefox, or Edge | 🖥️ Resolution: 1280x720 or higher</p>
+            <p class="last-updated">📅 Last Updated: 06 Dec 2025</p>
+        </div>
+        <p>&copy; 2025 Zaiyani Zarli. Copyright. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
